@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101218" />
+    <meta name="description" content="CineBridge is a demo for listening to movie dialogue in your language." />
+    <title>CineBridge — Movies in your language</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="#top"><span class="brand-icon">C</span><span>Cine<span>Bridge</span></span></a>
+        <span class="demo-label"><i></i> CONCEPT DEMO</span>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">A NEW WAY TO WATCH TOGETHER</p>
+            <h1>Imagine every movie<br />in <span>your language.</span></h1>
+            <p class="hero-text">A concept for hearing translated movie dialogue through your earbuds, headphones, or speakers—even when a dub is unavailable.</p>
+            <div class="language-path" aria-label="Original movie audio translated to your headphones">
+              <span class="path-pill"><b>01</b> Movie audio</span><span class="path-arrow">→</span>
+              <span class="path-pill"><b>02</b> Your language</span><span class="path-arrow">→</span>
+              <span class="path-pill"><b>03</b> Your device</span>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="sound-wave wave-a"></div><div class="sound-wave wave-b"></div><div class="sound-wave wave-c"></div>
+            <div class="bridge-orb"><span>C</span></div>
+            <div class="device-bubble earbuds">♪</div><div class="device-bubble speaker">▤</div>
+          </div>
+        </section>
+
+        <section class="workspace" aria-label="CineBridge sample demo">
+          <div class="setup-card">
+            <div class="section-title"><div><p class="eyebrow">SET UP YOUR LISTENING</p><h2>Make it yours</h2></div><span class="step">01</span></div>
+            <label for="source-language">Movie language</label>
+            <select id="source-language"><option>Auto-detect (idea)</option><option>English</option><option>Korean</option><option>Japanese</option><option>Spanish</option><option>French</option></select>
+            <label for="target-language">Listen in</label>
+            <select id="target-language"><option value="hi-IN">Hindi</option><option value="en-US">English</option><option value="es-ES">Spanish</option><option value="fr-FR">French</option></select>
+            <label for="output-device">Play sample through</label>
+            <select id="output-device"><option>Earbuds</option><option>Headphones</option><option>Speaker</option></select>
+            <button class="play-button" id="play-sample" type="button"><span>▶</span> Play sample translation</button>
+            <button class="stop-button" id="stop-sample" type="button" disabled>Stop sample</button>
+            <p class="small-note">Sample sound uses your device’s default audio output. Choose your earbuds or speaker in your computer settings.</p>
+          </div>
+
+          <div class="preview-card">
+            <div class="preview-top"><div><p class="eyebrow">WHAT YOU WOULD HEAR</p><h2>Translation preview</h2></div><span class="preview-tag">SAMPLE ONLY</span></div>
+            <div class="movie-frame">
+              <div class="stars"></div><div class="frame-caption">A scene without a dub<br /><span>now imagined in your language</span></div>
+              <div class="frame-controls"><span class="control-play">▶</span><div class="progress"><i></i></div><span>00:18</span><span>⋯</span></div>
+            </div>
+            <div class="translation-box">
+              <div class="translation-icon">Aa</div>
+              <div><p class="eyebrow">SAMPLE TRANSLATION</p><p class="translation-text" id="translation-text" lang="hi">मुझे उम्मीद नहीं थी कि तुम यहाँ मिलोगे।</p></div>
+            </div>
+            <p class="status" id="status" role="status">Demo only: not connected to movie audio or live translation.</p>
+          </div>
+        </section>
+
+        <section class="how-it-works">
+          <p class="eyebrow">THE IDEA IN THREE STEPS</p>
+          <div class="steps-grid">
+            <article><span>01</span><h3>Choose a movie</h3><p>Watch in the original language, even if your preferred dub is missing.</p></article>
+            <article><span>02</span><h3>Choose your language</h3><p>CineBridge would translate spoken lines into the language you select.</p></article>
+            <article><span>03</span><h3>Listen your way</h3><p>Hear the translated voice through earbuds, headphones, or speakers.</p></article>
+          </div>
+        </section>
+      </main>
+      <footer><span>CINEBRIDGE · CONCEPT PROTOTYPE</span><span>Live movie translation is not implemented in this demo.</span></footer>
+    </div>
+  </body>
+</html>
