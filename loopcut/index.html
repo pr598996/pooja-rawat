@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141016">
+  <meta name="description" content="Turn a short-video idea into three connected 10-second video prompts.">
+  <title>LoopCut — 3 scenes, 1 short</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="brand" href="#top"><span class="mark">L</span>Loop<span>Cut</span></a><span class="concept"><i></i> PROMPT BUILDER DEMO</span></header>
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">A SHORT STORY, IN THREE BEATS</p>
+        <h1>3 scenes.<br><span>1 smooth loop.</span></h1>
+        <p>Build three connected 10-second prompts for one 30-second vertical short. Keep the story moving and bring the last frame back to the first.</p>
+        <div class="timeline"><span>HOOK · 00–10s</span><b></b><span>TWIST · 10–20s</span><b></b><span>PAYOFF · 20–30s</span></div>
+      </section>
+      <section class="builder">
+        <div class="title-row"><div><p class="eyebrow">MAKE A PROMPT SET</p><h2>Start with your idea</h2></div><span class="pill">30 SECONDS TOTAL</span></div>
+        <label for="idea">What happens in your short?</label>
+        <textarea id="idea" maxlength="240" placeholder="Example: A tiny robot finds a glowing seed in a city garden…"></textarea>
+        <label for="character">Keep this character consistent</label>
+        <input id="character" maxlength="140" value="The same small silver robot with one blue eye and a yellow scarf" />
+        <div class="options">
+          <label for="mood">Mood<select id="mood"><option value="mystery">Mysterious</option><option value="funny">Funny</option><option value="inspiring">Inspiring</option><option value="satisfying">Satisfying</option></select></label>
+          <label for="language">Spoken line<select id="language"><option value="Hindi">Hindi</option><option value="English">English</option></select></label>
+          <label for="pace">Pace<select id="pace"><option value="fast">Fast cuts</option><option value="steady">Steady cinematic</option></select></label>
+        </div>
+        <button id="make-prompts" class="primary">Create my 3 prompts <span>→</span></button>
+        <p class="fine">This demo writes prompts only. It does not generate a video or promise viral views.</p>
+      </section>
+      <section class="output">
+        <div class="title-row"><div><p class="eyebrow">YOUR THREE PARTS</p><h2>Copy into your video tool</h2></div><button id="copy-all" class="secondary" disabled>Copy all 3</button></div>
+        <div id="parts" class="parts"><div class="empty"><span>✳</span><p>Your three scene prompts will appear here.</p></div></div>
+      </section>
+      <footer><span>LOOPCUT · CONCEPT PROTOTYPE</span><span>Video generation is not connected.</span></footer>
+    </main>
+  </div>
+</body>
+</html>
