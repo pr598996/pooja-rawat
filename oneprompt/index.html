@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10111a">
+  <meta name="description" content="OnePrompt compares the idea of using one prompt across multiple AI tools with time limits.">
+  <title>OnePrompt — One question, many answers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top"><span class="brand-mark">1</span><span>One<span>Prompt</span></span></a>
+      <span class="demo-label"><i></i> CONCEPT DEMO</span>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">YOUR PROMPT, ROUTED YOUR WAY</p>
+        <h1>One prompt.<br><span>A fair race.</span></h1>
+        <p class="hero-copy">Compare the idea of sending one prompt to several AI tools, with a clear timer for each and free-tier limits in view.</p>
+        <div class="hero-tags"><span>ONE INPUT</span><b>→</b><span>MANY TOOLS</span><b>→</b><span>ONE COMPARISON</span></div>
+      </section>
+
+      <section class="composer">
+        <div class="section-heading"><div><p class="eyebrow">01 / WRITE ONCE</p><h2>What do you want to ask?</h2></div><span class="demo-pill">LOCAL DEMO</span></div>
+        <textarea id="prompt" maxlength="1200" placeholder="Example: Explain how rainbows form in simple words…" aria-label="Your prompt"></textarea>
+        <div class="composer-bottom"><span id="char-count">0 / 1200</span><label class="mode-label" for="run-mode">Run mode
+          <select id="run-mode"><option value="parallel">Together</option><option value="sequential">One by one</option></select>
+        </label></div>
+      </section>
+
+      <section class="providers">
+        <div class="section-heading"><div><p class="eyebrow">02 / PICK TOOLS</p><h2>Choose who gets the prompt</h2></div><button id="select-all" class="text-button" type="button">Select all</button></div>
+        <div class="provider-grid">
+          <article class="provider-card" data-provider="ollama">
+            <div class="provider-top"><label class="check-wrap"><input class="provider-check" type="checkbox" checked><span class="fake-check"></span><span class="provider-name">Ollama local</span></label><span class="free-tag local">LOCAL</span></div>
+            <p>Run an open model on your own computer. Free to run locally; speed depends on your hardware.</p>
+            <div class="timer-row"><label for="time-ollama">Time limit</label><div><input id="time-ollama" class="time-input" type="number" min="2" max="60" value="12"><span>sec</span></div></div>
+          </article>
+          <article class="provider-card" data-provider="gemini">
+            <div class="provider-top"><label class="check-wrap"><input class="provider-check" type="checkbox" checked><span class="fake-check"></span><span class="provider-name">Gemini API</span></label><span class="free-tag limited">LIMITED FREE</span></div>
+            <p>Some models have a limited free API tier. Check current limits and data terms before connecting.</p>
+            <div class="timer-row"><label for="time-gemini">Time limit</label><div><input id="time-gemini" class="time-input" type="number" min="2" max="60" value="12"><span>sec</span></div></div>
+          </article>
+          <article class="provider-card" data-provider="groq">
+            <div class="provider-top"><label class="check-wrap"><input class="provider-check" type="checkbox" checked><span class="fake-check"></span><span class="provider-name">Groq API</span></label><span class="free-tag limited">LIMITED FREE</span></div>
+            <p>Developer access has provider-set request and token limits that can change.</p>
+            <div class="timer-row"><label for="time-groq">Time limit</label><div><input id="time-groq" class="time-input" type="number" min="2" max="60" value="12"><span>sec</span></div></div>
+          </article>
+        </div>
+        <p class="provider-note"><span>ⓘ</span> Free access is not unlimited. This demo does not connect to these services, and it will never start a paid request.</p>
+      </section>
+
+      <div class="run-row"><button id="run-button" class="run-button" type="button">▶ &nbsp; Run comparison demo</button><span id="run-status">No AI services connected</span></div>
+      <section class="results" aria-live="polite">
+        <div class="section-heading"><div><p class="eyebrow">03 / COMPARE</p><h2>Answers side by side</h2></div><span class="simulated-label">SIMULATED PREVIEW</span></div>
+        <div id="result-grid" class="result-grid"><div class="empty-card"><span>✳</span><p>Your comparison preview will appear here.</p><small>This demo will not send your prompt anywhere.</small></div></div>
+      </section>
+      <footer><span>ONEPROMPT · AN EARLY CONCEPT</span><span>Real provider connections are not implemented.</span></footer>
+    </main>
+  </div>
+</body>
+</html>
