@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101114" />
+    <meta name="description" content="Turn one video idea into three connected, fast-paced 10-second Shorts prompts." />
+    <title>ScrollStop Studio — Shorts prompt builder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="ScrollStop Studio home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span>scrollstop<span class="brand-light">.studio</span></span>
+        </a>
+        <span class="topbar-note"><span class="status-dot"></span> SHORTS PROMPT BUILDER</span>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">ONE IDEA → THREE CONNECTED CLIPS</p>
+            <h1>Make the next<br /><span>second matter.</span></h1>
+            <p class="hero-text">Build a fast, three-part Shorts plan with a sharp opening, rising curiosity, and a clean handoff between clips.</p>
+            <div class="hero-chips"><span>3 × 10 seconds</span><span>9:16 vertical</span><span>Fast-cut pacing</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="play-core"><span></span></div>
+            <div class="orbit-label label-top">HOOK</div><div class="orbit-label label-right">BUILD</div><div class="orbit-label label-bottom">LOOP</div>
+          </div>
+        </section>
+
+        <section class="builder-grid" aria-label="Shorts prompt builder">
+          <form class="panel form-panel" id="idea-form">
+            <div class="panel-heading">
+              <div><p class="eyebrow">THE STARTING POINT</p><h2>Your video idea</h2></div>
+              <span class="step-number">01</span>
+            </div>
+            <label for="topic">What is the Short about?</label>
+            <textarea id="topic" name="topic" rows="3" maxlength="180" placeholder="Example: What if Earth stopped spinning for one second?" required>What if Earth stopped spinning for one second?</textarea>
+            <div class="field-row">
+              <div class="field-group"><label for="niche">Niche</label><select id="niche"><option>Science &amp; curiosity</option><option>History</option><option>Technology</option><option>Travel</option><option>Food</option><option>Personal growth</option><option>Custom</option></select></div>
+              <div class="field-group"><label for="language">Voiceover language</label><select id="language"><option value="English">English</option><option value="Hinglish">Hinglish</option><option value="Hindi">Hindi</option></select></div>
+            </div>
+            <div class="field-row">
+              <div class="field-group"><label for="audience">Audience</label><input id="audience" maxlength="80" value="Curious viewers who like surprising facts" /></div>
+              <div class="field-group"><label for="energy">Pacing</label><select id="energy"><option value="rapid">Rapid and energetic</option><option value="dramatic">Dramatic and suspenseful</option><option value="playful">Playful and surprising</option></select></div>
+            </div>
+            <button class="primary-button" type="submit"><span>Build my 3-part plan</span><span aria-hidden="true">↗</span></button>
+            <p class="fine-print">Made for creative planning. No prompt can promise views or virality.</p>
+          </form>
+
+          <section class="panel output-panel" aria-live="polite" aria-busy="false">
+            <div class="panel-heading output-heading">
+              <div><p class="eyebrow">YOUR SHORTS SEQUENCE</p><h2 id="output-title">Three beats. One story.</h2></div>
+              <button id="download-all" class="quiet-button" type="button" disabled>↓ <span>Download plan</span></button>
+            </div>
+            <div class="clip-list" id="clip-list">
+              <article class="clip-card placeholder-card"><span class="clip-index">01</span><div><p class="clip-timing">0–10 SEC · THE HOOK</p><h3>Stop the scroll in the first frame.</h3><p>Enter your idea to generate a prompt with a visual hook and an open question.</p></div></article>
+              <article class="clip-card placeholder-card"><span class="clip-index">02</span><div><p class="clip-timing">10–20 SEC · THE BUILD</p><h3>Raise the stakes.</h3><p>Part two continues the exact scene and answers just enough to earn the next watch.</p></div></article>
+              <article class="clip-card placeholder-card"><span class="clip-index">03</span><div><p class="clip-timing">20–30 SEC · THE PAYOFF</p><h3>Deliver, then loop.</h3><p>Part three resolves the idea and links its final image back to the opening.</p></div></article>
+            </div>
+            <div class="metadata" id="metadata" hidden>
+              <div><p class="eyebrow">POSTING STARTERS</p><p id="title-suggestion"></p></div>
+              <div><p class="eyebrow">CAPTION + TAGS</p><p id="caption-suggestion"></p></div>
+            </div>
+          </section>
+        </section>
+      </main>
+      <footer><span>SCROLLSTOP STUDIO</span><span>Built for curiosity. No virality guarantees.</span></footer>
+    </div>
+  </body>
+</html>
+
