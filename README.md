@@ -13,6 +13,9 @@ Imagine writing one prompt and comparing answers from several AI tools, with a t
 ### [ScrollStop Studio](./scrollstop-studio)
 A small concept for shaping short-video ideas into fast, attention-catching stories.
 
+### [LoopCut](./loopcut)
+Turn one short idea into three linked 10-second prompts, with consistent characters, fast cuts, and a looping ending.
+
 ## Try a demo
 
 Open a project's folder, then open its index.html file in a modern browser. Read that project's README for details about what works and what is still an idea.
